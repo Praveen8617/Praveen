@@ -1,0 +1,117 @@
+Execution log for queries_day4.sql
+Database: week1_analytics.db (SQLite 3.50.4)
+Queries executed: 8
+================================================================================
+
+### Q1: Non-correlated subquery — Superstore orders above average order-line revenue
+Rows returned: 15 | Columns: ['order_id', 'order_date', 'region', 'category', 'sub_category', 'sales', 'profit']
+      order_id order_date  region        category sub_category     sales     profit
+CA-2014-145317 2014-03-18   South      Technology     Machines 22638.480 -1811.0784
+CA-2016-118689 2016-10-02 Central      Technology      Copiers 17499.950  8399.9760
+CA-2017-140151 2017-03-23    West      Technology      Copiers 13999.960  6719.9808
+CA-2017-127180 2017-10-22    East      Technology      Copiers 11199.968  3919.9888
+CA-2017-166709 2017-11-17    East      Technology      Copiers 10499.970  5039.9856
+CA-2016-117121 2016-12-17 Central Office Supplies      Binders  9892.740  4946.3700
+CA-2014-116904 2014-09-23 Central Office Supplies      Binders  9449.950  4630.4755
+US-2016-107440 2016-04-16    East      Technology     Machines  9099.930  2365.9818
+CA-2016-158841 2016-02-02   South      Technology     Machines  8749.950  2799.9840
+CA-2016-143714 2016-05-23    East      Technology      Copiers  8399.976  1119.9968
+CA-2014-143917 2014-07-25    West Office Supplies     Supplies  8187.650   327.5060
+CA-2014-139892 2014-09-08 Central      Technology     Machines  8159.952 -1359.9920
+US-2017-168116 2017-11-04   South      Technology     Machines  7999.980 -3839.9904
+CA-2014-145541 2014-12-14    East      Technology     Machines  6999.960  2239.9872
+CA-2015-145352 2015-03-16   South Office Supplies      Binders  6354.950  3177.4750
+
+### Q2: Non-correlated subquery — NSE 500 companies beating overall mean ROE with below-mean PE
+Rows returned: 15 | Columns: ['symbol', 'company_name', 'industry', 'market_cap_cr', 'pe_ratio', 'roe_pct']
+symbol          company_name industry  market_cap_cr  pe_ratio  roe_pct
+SYN291 Synthetic Company 291  Banking           7881      14.1     35.5
+SYN371 Synthetic Company 371   Cement           7723      20.5     33.3
+SYN369 Synthetic Company 369     Auto           2833      24.6     31.0
+SYN099  Synthetic Company 99  Banking          46559      13.8     29.5
+SYN198 Synthetic Company 198  Telecom           4346      10.3     28.5
+SYN048  Synthetic Company 48   Metals          22457       9.3     28.2
+SYN466 Synthetic Company 466  Telecom           2745      23.5     27.7
+SYN055  Synthetic Company 55  Banking          40783      12.7     27.5
+SYN232 Synthetic Company 232     Auto          18623      22.6     26.8
+SYN413 Synthetic Company 413   Cement           7009      24.7     26.6
+SYN203 Synthetic Company 203  Telecom          20552      21.6     26.4
+SYN105 Synthetic Company 105     Auto           5846      22.3     26.2
+SYN210 Synthetic Company 210   Energy           4321      17.8     24.2
+SYN299 Synthetic Company 299  Banking            827       9.6     24.1
+SYN381 Synthetic Company 381  Telecom            642      16.0     24.0
+
+### Q3: Correlated subquery — Top revenue order line inside each region
+Rows returned: 4 | Columns: ['region', 'order_id', 'order_date', 'category', 'product_name', 'sales', 'profit']
+ region       order_id order_date   category                                          product_name     sales     profit
+  South CA-2014-145317 2014-03-18 Technology Cisco TelePresence System EX90 Videoconferencing Unit 22638.480 -1811.0784
+Central CA-2016-118689 2016-10-02 Technology                 Canon imageCLASS 2200 Advanced Copier 17499.950  8399.9760
+   West CA-2017-140151 2017-03-23 Technology                 Canon imageCLASS 2200 Advanced Copier 13999.960  6719.9808
+   East CA-2017-127180 2017-10-22 Technology                 Canon imageCLASS 2200 Advanced Copier 11199.968  3919.9888
+
+### Q4: Correlated subquery — Top ROE company in each NSE 500 industry
+Rows returned: 10 | Columns: ['industry', 'symbol', 'company_name', 'roe_pct', 'pe_ratio', 'market_cap_cr']
+ industry symbol          company_name  roe_pct  pe_ratio  market_cap_cr
+  Banking SYN291 Synthetic Company 291     35.5      14.1           7881
+   Cement SYN371 Synthetic Company 371     33.3      20.5           7723
+  Telecom SYN081  Synthetic Company 81     32.4      29.5          35009
+     Auto SYN334 Synthetic Company 334     32.3      31.6           8122
+       IT SYN094  Synthetic Company 94     30.1      34.2           3612
+     FMCG SYN318 Synthetic Company 318     28.8      36.8          11025
+   Pharma SYN096  Synthetic Company 96     28.7      31.3           3092
+   Metals SYN048  Synthetic Company 48     28.2       9.3          22457
+Chemicals SYN124 Synthetic Company 124     27.9      30.1           6453
+   Energy SYN182 Synthetic Company 182     27.3      26.2           1827
+
+### Q5: CTE — Monthly revenue and running total by month
+Rows returned: 48 | Columns: ['year', 'year_month', 'revenue', 'profit', 'ytd_revenue', 'cumulative_all_time_revenue']
+ year year_month  revenue   profit  ytd_revenue  cumulative_all_time_revenue
+ 2014    2014-01 14236.90  2450.19     14236.90                     14236.90
+ 2014    2014-02  4519.89   862.31     18756.79                     18756.79
+ 2014    2014-03 55691.01   498.73     74447.80                     74447.80
+ 2014    2014-04 28295.35  3488.84    102743.15                    102743.15
+ 2014    2014-05 23648.29  2738.71    126391.44                    126391.44
+ 2014    2014-06 34595.13  4976.52    160986.57                    160986.57
+ 2014    2014-07 33946.39  -841.48    194932.96                    194932.96
+ 2014    2014-08 27909.47  5318.10    222842.43                    222842.43
+ 2014    2014-09 81777.35  8328.10    304619.78                    304619.78
+ 2014    2014-10 31453.39  3448.26    336073.17                    336073.17
+ 2014    2014-11 78628.72  9292.13    414701.89                    414701.89
+ 2014    2014-12 69545.62  8983.57    484247.51                    484247.51
+ 2015    2015-01 18174.08 -3281.01     18174.08                    502421.59
+ 2015    2015-02 11951.41  2813.85     30125.49                    514373.00
+ 2015    2015-03 38726.25  9732.10     68851.74                    553099.25
+... (33 more rows omitted from preview)
+
+### Q6: Chained CTEs (2 CTEs) — Year-over-Year (YoY) revenue comparison
+Rows returned: 4 | Columns: ['year', 'orders', 'total_revenue', 'total_profit', 'prev_year_revenue', 'yoy_growth_pct']
+ year  orders  total_revenue  total_profit  prev_year_revenue  yoy_growth_pct
+ 2014     969      484247.50      49543.97                NaN             NaN
+ 2015    1038      470532.51      61618.60          484247.50           -2.83
+ 2016    1315      609205.60      81795.17          470532.51           29.47
+ 2017    1687      733215.26      93439.27          609205.60           20.36
+
+### Q7: Chained CTEs + Window Function RANK() — Top 3 products per region by revenue
+Rows returned: 12 | Columns: ['region', 'region_rank', 'product_id', 'product_name', 'category', 'units_sold', 'total_revenue', 'total_profit']
+ region  region_rank      product_id                                                  product_name        category  units_sold  total_revenue  total_profit
+Central            1 TEC-CO-10004722                         Canon imageCLASS 2200 Advanced Copier      Technology           5       17499.95       8399.98
+Central            2 TEC-MA-10000822                     Lexmark MX611dhe Monochrome Laser Printer      Technology          13       14279.92      -1189.99
+Central            3 OFF-BI-10001120                          Ibico EPK-21 Electric Binding System Office Supplies          10       11339.94       1700.99
+   East            1 TEC-CO-10004722                         Canon imageCLASS 2200 Advanced Copier      Technology          11       30099.91      10079.97
+   East            2 TEC-MA-10001047              3D Systems Cube Printer, 2nd Generation, Magenta      Technology          11       14299.89       3717.97
+   East            3 FUR-BO-10004834 Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish       Furniture          18       11717.03       -493.35
+  South            1 TEC-MA-10002412         Cisco TelePresence System EX90 Videoconferencing Unit      Technology           6       22638.48      -1811.08
+  South            2 TEC-MA-10001127     HP Designjet T520 Inkjet Large Format Printer - 24" Color      Technology           8       11374.94       1854.99
+  South            3 OFF-BI-10001359                    GBC DocuBind TL300 Electric Binding System Office Supplies          17        8342.01        260.13
+   West            1 TEC-CO-10004722                         Canon imageCLASS 2200 Advanced Copier      Technology           4       13999.96       6719.98
+   West            2 OFF-SU-10000151                   High Speed Automatic Electric Letter Opener Office Supplies           8       13100.24        524.01
+   West            3 FUR-CH-10001215                 Global Troy Executive Leather Low-Back Tilter       Furniture          25       10019.60        626.23
+
+### Q8: Rewritten nested subquery as readable CTE — High-performing NSE 500 industries
+Rows returned: 5 | Columns: ['industry', 'n_companies', 'avg_roe', 'avg_pe', 'total_mcap_cr', 'roe_spread_vs_market', 'pe_spread_vs_market']
+industry  n_companies  avg_roe  avg_pe  total_mcap_cr  roe_spread_vs_market  pe_spread_vs_market
+ Telecom           58    16.08   23.67      1674403.0                  0.89                -1.06
+    Auto           43    15.89   22.32       562336.0                  0.70                -2.41
+  Energy           53    15.77   24.79       644796.0                  0.58                 0.06
+      IT           50    15.38   27.37       700626.0                  0.19                 2.64
+    FMCG           61    15.24   45.08       619536.0                  0.05                20.35

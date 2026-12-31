@@ -1,0 +1,111 @@
+Execution log for queries_day2.sql
+Database: week1_analytics.db (SQLite 3.50.4)
+Queries executed: 8
+================================================================================
+
+### Q1: INNER JOIN — Combine sales fact table with product, customer, and date dimensions
+Rows returned: 500 | Columns: ['row_id', 'order_id', 'order_date', 'year', 'quarter', 'year_month', 'customer_name', 'segment', 'region', 'region_manager', 'category', 'sub_category', 'product_name', 'sales', 'quantity', 'discount', 'profit']
+ row_id       order_id order_date  year quarter year_month     customer_name     segment  region    region_manager        category sub_category                                             product_name    sales  quantity  discount   profit
+    907 CA-2017-143259 2017-12-30  2017      Q4    2017-12 Patrick O'Donnell    Consumer    East       Chuck Magee       Furniture    Bookcases     Bush Westfield Collection Bookcases, Fully Assembled  323.136         4       0.2  12.1176
+    646 CA-2017-126221 2017-12-30  2017      Q4    2017-12       Chuck Clark Home Office Central    Kelly Williams Office Supplies   Appliances Eureka The Boss Plus 12-Amp Hard Box Upright Vacuum, Red  209.300         2       0.0  56.5110
+    908 CA-2017-143259 2017-12-30  2017      Q4    2017-12 Patrick O'Donnell    Consumer    East       Chuck Magee      Technology       Phones                                Gear Head AU3700S Headset   90.930         7       0.0   2.7279
+    909 CA-2017-143259 2017-12-30  2017      Q4    2017-12 Patrick O'Donnell    Consumer    East       Chuck Magee Office Supplies      Binders                     Wilson Jones Legal Size Ring Binders   52.776         3       0.2  19.7910
+   1298 CA-2017-115427 2017-12-30  2017      Q4    2017-12        Erica Bern   Corporate    West     Anna Andreadi Office Supplies      Binders                      Ibico Hi-Tech Manual Binding System   20.720         2       0.2   6.4750
+   1297 CA-2017-115427 2017-12-30  2017      Q4    2017-12        Erica Bern   Corporate    West     Anna Andreadi Office Supplies      Binders          Cardinal Slant-D Ring Binder, Heavy Gauge Vinyl   13.904         2       0.2   4.5188
+   5092 CA-2017-156720 2017-12-30  2017      Q4    2017-12     Jill Matthias    Consumer    West     Anna Andreadi Office Supplies    Fasteners                                      Bagged Rubber Bands    3.024         3       0.2  -0.6048
+   7633 US-2017-158526 2017-12-29  2017      Q4    2017-12  Katherine Hughes    Consumer   South Cassandra Brandow       Furniture       Chairs    DMI Arturo Collection Mission-style Design Wood Chair 1207.840         8       0.0 314.0384
+   1878 CA-2017-118885 2017-12-29  2017      Q4    2017-12      James Galang    Consumer    West     Anna Andreadi       Furniture       Chairs                Global High-Back Leather Tilter, Burgundy  393.568         4       0.2 -44.2764
+   1879 CA-2017-118885 2017-12-29  2017      Q4    2017-12      James Galang    Consumer    West     Anna Andreadi      Technology       Phones                                         Adtran 1202752G1  302.376         3       0.2  22.6782
+   7636 US-2017-158526 2017-12-29  2017      Q4    2017-12  Katherine Hughes    Consumer   South Cassandra Brandow       Furniture       Chairs            Global Leather and Oak Executive Chair, Black  300.980         1       0.0  87.2842
+   7637 US-2017-158526 2017-12-29  2017      Q4    2017-12  Katherine Hughes    Consumer   South Cassandra Brandow       Furniture       Chairs                    Harbour Creations Steel Folding Chair  258.750         3       0.0  77.6250
+   4240 CA-2017-158673 2017-12-29  2017      Q4    2017-12       Ken Brennan   Corporate Central    Kelly Williams Office Supplies        Paper                                               Xerox 1915  209.700         2       0.0 100.6560
+   5132 CA-2017-146626 2017-12-29  2017      Q4    2017-12      Ben Peterman   Corporate    West     Anna Andreadi       Furniture  Furnishings                                  Nu-Dell Executive Frame  101.120         8       0.0  37.4144
+   5458 CA-2017-130631 2017-12-29  2017      Q4    2017-12     Bruce Stewart    Consumer    West     Anna Andreadi       Furniture  Furnishings                  Hand-Finished Solid Wood Document Frame   68.460         2       0.0  20.5380
+... (485 more rows omitted from preview)
+
+### Q2: LEFT JOIN — Show ALL regions (including planned 'Canada' with 0 orders)
+Rows returned: 5 | Columns: ['region', 'region_manager', 'market_status', 'order_lines', 'total_sales', 'total_profit']
+ region    region_manager market_status  order_lines  total_sales  total_profit
+   West     Anna Andreadi        Active         3203    725457.82     108418.45
+   East       Chuck Magee        Active         2848    678781.24      91522.78
+Central    Kelly Williams        Active         2323    501239.89      39706.36
+  South Cassandra Brandow        Active         1620    391721.91      46749.43
+ Canada   TBD (Expansion)       Planned            0         0.00          0.00
+
+### Q3: RIGHT JOIN — Preserve every industry in dim_industries (shows 'Renewable Energy' watchlist)
+Rows returned: 11 | Columns: ['industry', 'sector_group', 'benchmark_pe', 'coverage_status', 'company_count', 'avg_pe_ratio']
+        industry   sector_group  benchmark_pe coverage_status  company_count  avg_pe_ratio
+            FMCG       Consumer          42.0          Active             61         45.08
+         Telecom       Services          32.0          Active             58         23.67
+          Metals    Commodities          12.0          Active             57         10.87
+          Energy Infrastructure          14.0          Active             53         24.79
+              IT       Services          28.0          Active             50         27.37
+         Banking     Financials          16.0          Active             48         16.86
+          Cement Infrastructure          26.0          Active             47         24.36
+          Pharma     Healthcare          30.0          Active             45         25.10
+            Auto  Manufacturing          22.0          Active             43         22.32
+       Chemicals  Manufacturing          27.0          Active             38         23.64
+Renewable Energy Infrastructure          35.0       Watchlist              0           NaN
+
+### Q4: FULL OUTER JOIN — Audit complete alignment between active orders and region master
+Rows returned: 5 | Columns: ['region', 'market_status', 'order_lines', 'total_sales']
+ region market_status  order_lines  total_sales
+   West        Active         3203    725457.82
+   East        Active         2848    678781.24
+Central        Active         2323    501239.89
+  South        Active         1620    391721.91
+ Canada       Planned            0         0.00
+
+### Q5: SELF-JOIN — Compare pairs of same-industry NSE 500 stocks where A has >2x market cap of B
+Rows returned: 15 | Columns: ['industry', 'larger_symbol', 'larger_mcap_cr', 'peer_symbol', 'peer_mcap_cr', 'mcap_ratio']
+industry larger_symbol  larger_mcap_cr peer_symbol  peer_mcap_cr  mcap_ratio
+      IT        SYN241           60895      SYN474          5268       11.56
+      IT        SYN271           58185      SYN474          5268       11.04
+      IT        SYN241           60895      SYN183          5882       10.35
+      IT        SYN271           58185      SYN183          5882        9.89
+      IT        SYN241           60895      SYN423          6235        9.77
+      IT        SYN271           58185      SYN423          6235        9.33
+      IT        SYN241           60895      SYN455          6896        8.83
+      IT        SYN241           60895      SYN303          7095        8.58
+      IT        SYN271           58185      SYN455          6896        8.44
+      IT        SYN241           60895      SYN128          7299        8.34
+      IT        SYN397           43775      SYN474          5268        8.31
+      IT        SYN271           58185      SYN303          7095        8.20
+      IT        SYN271           58185      SYN128          7299        7.97
+      IT        SYN241           60895      SYN308          8005        7.61
+      IT        SYN134           39218      SYN474          5268        7.44
+
+### Q6: Fan-out / duplicate-row diagnosis — Check why joining raw product_name mappings duplicates rows
+Rows returned: 10 | Columns: ['product_id', 'distinct_names', 'names']
+     product_id  distinct_names                                                                                                                                 names
+FUR-BO-10002213               2                                                DMI Eclipse Executive Suite Bookcases,Sauder Forest Hills Library, Woodland Oak Finish
+FUR-CH-10001146               2                                                                  Global Value Mid-Back Manager's Chair, Gray,Global Task Chair, Black
+FUR-FU-10001473               2                                                        DAX Wood Document Frame,Eldon Executive Woodline II Desk Accessories, Mahogany
+FUR-FU-10004017               2 Tenex Contemporary Contur Chairmats for Low and Medium Pile Carpet, Computer, 39" x 49",Executive Impressions 13" Chairman Wall Clock
+FUR-FU-10004091               2                                          Howard Miller 13" Diameter Goldtone Round Wall Clock,Eldon 200 Class Desk Accessories, Black
+FUR-FU-10004270               2                                          Eldon Image Series Desk Accessories, Burgundy,Executive Impressions 13" Clairmont Wall Clock
+FUR-FU-10004848               2                                                  Howard Miller 13-3/4" Diameter Brushed Chrome Round Wall Clock,DAX Solid Wood Frames
+FUR-FU-10004864               2                                               Howard Miller 14-1/2" Diameter Chrome Round Wall Clock,Eldon 500 Class Desk Accessories
+OFF-AP-10000576               2                                                                   Belkin 7 Outlet SurgeMaster II,Belkin 325VA UPS Surge Protector, 6'
+OFF-AR-10001149               2                             Sanford Colorific Colored Pencils, 12/Box,Avery Hi-Liter Comfort Grip Fluorescent Highlighter, Yellow Ink
+
+### Q7: Cardinality / fan-out validation — Verify deduplicated dim_products produces 1:1 row count
+Rows returned: 2 | Columns: ['check_name', 'row_count']
+            check_name  row_count
+base_superstore_orders       9994
+ inner_join_dedup_dims       9994
+
+### Q8: Multi-table business insight — NSE 500 valuation vs sector benchmark PE
+Rows returned: 11 | Columns: ['sector_group', 'industry', 'benchmark_pe', 'companies', 'actual_avg_pe', 'pe_vs_benchmark']
+  sector_group         industry  benchmark_pe  companies  actual_avg_pe  pe_vs_benchmark
+Infrastructure           Energy          14.0         53          24.79            10.79
+      Consumer             FMCG          42.0         61          45.08             3.08
+    Financials          Banking          16.0         48          16.86             0.86
+ Manufacturing             Auto          22.0         43          22.32             0.32
+      Services               IT          28.0         50          27.37            -0.63
+   Commodities           Metals          12.0         57          10.87            -1.13
+Infrastructure           Cement          26.0         47          24.36            -1.64
+ Manufacturing        Chemicals          27.0         38          23.64            -3.36
+    Healthcare           Pharma          30.0         45          25.10            -4.90
+      Services          Telecom          32.0         58          23.67            -8.33
+Infrastructure Renewable Energy          35.0          0            NaN              NaN

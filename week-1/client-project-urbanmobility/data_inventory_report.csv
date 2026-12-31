@@ -1,0 +1,9 @@
+file_name,pack_group,size_bytes,rows,columns,null_cells,duplicate_rows,key_column,date_range,reliability,notes
+p133_stops.csv,Core (p133),3286,90,5,0,0,stop_id (90 unique),N/A,High,"Primary stop master (90 stops, 5 zones, lat/lon in Pune region)"
+p133_routes.csv,Core (p133),633,34,2,0,0,route_id (34 unique),N/A,High,Primary route master (34 routes — meets 30+ routes criterion)
+p133_route_stops.csv,Core (p133),7762,340,4,0,0,route_id (34 unique),N/A,High,Ordered stop sequences per route (edges for NetworkX graph)
+p133_segment_trips.csv,Core (p133),1099858,24000,8,0,0,route_id (34 unique),2026-09-01 to 2026-11-30,High,"Trip-level delay, congestion & boardings (Sep–Nov 2026)"
+p133_data_dictionary.md,Docs (p133),1528,51,markdown,0,0,N/A,N/A,High (reference doc),Schema reference & brief-question mapping for p133 pack
+da_bus_routes.csv,Legacy/Misc (da_*),1297,20,8,0,0,route_id (20 unique),N/A,Low (schema mismatch),"Schema mismatch: inter-city freight fields (supplier_id, R001–R020)"
+da_ridership_data.csv,Supplement (da_*),159457,3600,10,0,0,route_id (20 unique),2026-03-01 to 2026-08-27,Medium (separate IDs/dates),"Daily route KPIs (R01–R20, Mar–Aug 2026); joins to da_journey_times"
+da_journey_times.csv,Supplement (da_*),186832,3600,10,0,0,route_id (20 unique),2026-03-01 to 2026-08-28,Medium (offset & clamp),"Trip durations/delays (R01–R20, Mar–Aug 2026); +5h hour_of_day offset"

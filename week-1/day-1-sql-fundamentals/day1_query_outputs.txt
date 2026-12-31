@@ -1,0 +1,192 @@
+Execution log for queries_day1.sql
+Database: week1_analytics.db (SQLite 3.50.4)
+Queries executed: 12
+================================================================================
+
+### Q1: Preview NSE 500 table (Project Task: verify SELECT * on both tables)
+Rows returned: 10 | Columns: ['symbol', 'company_name', 'industry', 'market_cap_cr', 'last_price_inr', 'pe_ratio', 'eps_inr', 'roe_pct', 'debt_to_equity', 'high_52w', 'low_52w']
+symbol         company_name  industry  market_cap_cr  last_price_inr  pe_ratio  eps_inr  roe_pct  debt_to_equity  high_52w  low_52w
+SYN001  Synthetic Company 1        IT          16754         1177.34      31.8    37.02     12.9            1.00   1442.21  1054.84
+SYN002  Synthetic Company 2 Chemicals          47540          171.79      35.4     4.85      9.7            0.12    223.59   103.42
+SYN003  Synthetic Company 3    Metals          41316         2302.25      16.7   137.86     11.8            0.55   3395.00  1945.67
+SYN004  Synthetic Company 4    Metals          34075          464.73      11.6    40.06     13.3            0.44    537.13   361.02
+SYN005  Synthetic Company 5   Telecom          17777           91.21      23.6     3.86     16.2            0.90    120.87    60.02
+SYN006  Synthetic Company 6   Banking          55748          167.21      20.5     8.16      8.6            1.42    247.11   115.44
+SYN007  Synthetic Company 7    Cement          44797          346.42      10.1    34.30      8.3            0.18    515.56   291.15
+SYN008  Synthetic Company 8      FMCG          15870          827.14      49.6    16.68      4.0            0.65    861.79   723.86
+SYN009  Synthetic Company 9    Metals           4584          701.85       4.0   175.46      3.3            0.69    863.63   452.25
+SYN010 Synthetic Company 10      FMCG           4649          265.23      51.2     5.18     23.0            0.81    286.51   237.19
+
+### Q2: Preview Superstore Orders table
+Rows returned: 10 | Columns: ['row_id', 'order_id', 'order_date', 'ship_date', 'ship_mode', 'customer_id', 'customer_name', 'segment', 'country', 'city', 'state', 'postal_code', 'region', 'product_id', 'category', 'sub_category', 'product_name', 'sales', 'quantity', 'discount', 'profit']
+ row_id       order_id order_date  ship_date      ship_mode customer_id   customer_name   segment       country            city      state postal_code region      product_id        category sub_category                                                     product_name    sales  quantity  discount    profit
+      1 CA-2016-152156 2016-11-08 2016-11-11   Second Class    CG-12520     Claire Gute  Consumer United States       Henderson   Kentucky       42420  South FUR-BO-10001798       Furniture    Bookcases                                Bush Somerset Collection Bookcase 261.9600         2      0.00   41.9136
+      2 CA-2016-152156 2016-11-08 2016-11-11   Second Class    CG-12520     Claire Gute  Consumer United States       Henderson   Kentucky       42420  South FUR-CH-10000454       Furniture       Chairs      Hon Deluxe Fabric Upholstered Stacking Chairs, Rounded Back 731.9400         3      0.00  219.5820
+      3 CA-2016-138688 2016-06-12 2016-06-16   Second Class    DV-13045 Darrin Van Huff Corporate United States     Los Angeles California       90036   West OFF-LA-10000240 Office Supplies       Labels        Self-Adhesive Address Labels for Typewriters by Universal  14.6200         2      0.00    6.8714
+      4 US-2015-108966 2015-10-11 2015-10-18 Standard Class    SO-20335  Sean O'Donnell  Consumer United States Fort Lauderdale    Florida       33311  South FUR-TA-10000577       Furniture       Tables                    Bretford CR4500 Series Slim Rectangular Table 957.5775         5      0.45 -383.0310
+      5 US-2015-108966 2015-10-11 2015-10-18 Standard Class    SO-20335  Sean O'Donnell  Consumer United States Fort Lauderdale    Florida       33311  South OFF-ST-10000760 Office Supplies      Storage                                   Eldon Fold 'N Roll Cart System  22.3680         2      0.20    2.5164
+      6 CA-2014-115812 2014-06-09 2014-06-14 Standard Class    BH-11710 Brosina Hoffman  Consumer United States     Los Angeles California       90032   West FUR-FU-10001487       Furniture  Furnishings Eldon Expressions Wood and Plastic Desk Accessories, Cherry Wood  48.8600         7      0.00   14.1694
+      7 CA-2014-115812 2014-06-09 2014-06-14 Standard Class    BH-11710 Brosina Hoffman  Consumer United States     Los Angeles California       90032   West OFF-AR-10002833 Office Supplies          Art                                                       Newell 322   7.2800         4      0.00    1.9656
+      8 CA-2014-115812 2014-06-09 2014-06-14 Standard Class    BH-11710 Brosina Hoffman  Consumer United States     Los Angeles California       90032   West TEC-PH-10002275      Technology       Phones                                   Mitel 5320 IP Phone VoIP phone 907.1520         6      0.20   90.7152
+      9 CA-2014-115812 2014-06-09 2014-06-14 Standard Class    BH-11710 Brosina Hoffman  Consumer United States     Los Angeles California       90032   West OFF-BI-10003910 Office Supplies      Binders             DXL Angle-View Binders with Locking Rings by Samsill  18.5040         3      0.20    5.7825
+     10 CA-2014-115812 2014-06-09 2014-06-14 Standard Class    BH-11710 Brosina Hoffman  Consumer United States     Los Angeles California       90032   West OFF-AP-10002892 Office Supplies   Appliances                                 Belkin F5C206VTEL 6 Outlet Surge 114.9000         5      0.00   34.4700
+
+### Q3: Verify row counts for both core datasets match source CSVs
+Rows returned: 2 | Columns: ['table_name', 'row_count']
+       table_name  row_count
+ nse500_companies        500
+superstore_orders       9994
+
+### Q4: Filter NSE 500 large-cap, high-ROE IT or Pharma stocks (WHERE + AND + IN)
+Rows returned: 11 | Columns: ['symbol', 'company_name', 'industry', 'market_cap_cr', 'pe_ratio', 'roe_pct']
+symbol          company_name industry  market_cap_cr  pe_ratio  roe_pct
+SYN246 Synthetic Company 246   Pharma         166639      27.3     23.2
+SYN241 Synthetic Company 241       IT          60895      27.9     16.7
+SYN397 Synthetic Company 397       IT          43775      32.0     27.1
+SYN134 Synthetic Company 134       IT          39218      30.2     18.5
+SYN153 Synthetic Company 153   Pharma          36270      24.9     16.6
+SYN257 Synthetic Company 257       IT          32447      26.1     16.5
+SYN036  Synthetic Company 36   Pharma          30372      30.6     23.5
+SYN014  Synthetic Company 14       IT          27206      24.3     19.6
+SYN145 Synthetic Company 145       IT          21410      22.4     21.5
+SYN268 Synthetic Company 268   Pharma          20912      24.7     22.6
+SYN146 Synthetic Company 146       IT          20541      15.1     17.8
+
+### Q5: Filter NSE 500 stocks with high leverage OR stretched valuation (WHERE + OR)
+Rows returned: 15 | Columns: ['symbol', 'company_name', 'industry', 'pe_ratio', 'debt_to_equity', 'roe_pct']
+symbol          company_name industry  pe_ratio  debt_to_equity  roe_pct
+SYN243 Synthetic Company 243     FMCG      61.9            0.35     18.4
+SYN283 Synthetic Company 283     FMCG      55.5            1.52     22.5
+SYN340 Synthetic Company 340     FMCG      55.1            0.70      3.2
+SYN216 Synthetic Company 216     FMCG      53.8            0.73     20.6
+SYN173 Synthetic Company 173     FMCG      51.7            1.01     10.0
+SYN010  Synthetic Company 10     FMCG      51.2            0.81     23.0
+SYN166 Synthetic Company 166     FMCG      51.2            1.35     23.0
+SYN162 Synthetic Company 162     FMCG      51.1            1.03     11.3
+SYN252 Synthetic Company 252     FMCG      51.0            1.55     20.6
+SYN052  Synthetic Company 52     FMCG      50.7            1.57     25.1
+SYN351 Synthetic Company 351     FMCG      50.7            0.54     15.4
+SYN407 Synthetic Company 407     FMCG      50.1            0.40      8.4
+SYN008   Synthetic Company 8     FMCG      49.6            0.65      4.0
+SYN085  Synthetic Company 85     FMCG      49.5            0.59     27.4
+SYN143 Synthetic Company 143     FMCG      49.2            0.57      9.1
+
+### Q6: Exclude Banking & Metals using NOT IN, filter mid-cap range (NOT + BETWEEN)
+Rows returned: 15 | Columns: ['symbol', 'company_name', 'industry', 'market_cap_cr', 'last_price_inr']
+symbol          company_name  industry  market_cap_cr  last_price_inr
+SYN469 Synthetic Company 469      FMCG          14861          791.85
+SYN131 Synthetic Company 131      FMCG          14604         3131.83
+SYN160 Synthetic Company 160    Energy          14585          319.37
+SYN136 Synthetic Company 136   Telecom          14557          107.76
+SYN401 Synthetic Company 401 Chemicals          14416          470.46
+SYN098  Synthetic Company 98      FMCG          14117          214.49
+SYN077  Synthetic Company 77 Chemicals          14052         1505.69
+SYN120 Synthetic Company 120 Chemicals          13809         1167.71
+SYN484 Synthetic Company 484    Energy          13752         1400.42
+SYN432 Synthetic Company 432      FMCG          13715          962.65
+SYN034  Synthetic Company 34    Cement          13704          985.18
+SYN487 Synthetic Company 487    Energy          13602         1446.91
+SYN017  Synthetic Company 17      FMCG          13460          202.00
+SYN366 Synthetic Company 366 Chemicals          13358         1033.68
+SYN279 Synthetic Company 279    Cement          13182         1179.52
+
+### Q7: Pattern matching with LIKE on Superstore product names (Chairs / Tables)
+Rows returned: 15 | Columns: ['order_id', 'order_date', 'region', 'category', 'sub_category', 'product_name', 'sales', 'profit']
+      order_id order_date  region        category sub_category                                                                               product_name    sales     profit
+CA-2017-118892 2017-08-17    East       Furniture       Chairs                                               HON 5400 Series Task Chairs for Big and Tall 4416.174  -630.8820
+CA-2015-116638 2015-01-28   South       Furniture       Tables                                   Chromcraft Bull-Nose Wood Oval Conference Tables & Bases 4297.644 -1862.3124
+CA-2014-116246 2014-09-12    East       Furniture       Chairs                                               HON 5400 Series Task Chairs for Big and Tall 3785.292   420.5880
+CA-2014-168494 2014-12-12    West       Furniture       Tables                                                 Bretford Rectangular Conference Table Tops 3610.848   135.4068
+CA-2016-122903 2016-05-27 Central       Furniture       Chairs                                               HON 5400 Series Task Chairs for Big and Tall 3504.900   700.9800
+CA-2015-164301 2015-03-26    West       Furniture       Tables                                       Bush Advantage Collection Racetrack Conference Table 3393.680   610.8624
+CA-2014-119375 2014-11-17    East Office Supplies      Storage                                     Smead Adjustable Mobile File Trolley with Lockable Top 2934.330   792.2691
+CA-2017-100111 2017-09-20    East       Furniture       Chairs                                 Hon 4070 Series Pagoda Armless Upholstered Stacking Chairs 2888.127   609.7157
+CA-2014-120474 2014-12-01 Central       Furniture       Chairs Office Star - Professional Matrix Back Chair with 2-to-1 Synchro Tilt and Mesh Fabric Seat 2807.840   673.8816
+CA-2017-102204 2017-05-01   South       Furniture       Chairs                                               HON 5400 Series Task Chairs for Big and Tall 2803.920     0.0000
+CA-2015-164777 2015-01-27    West       Furniture       Chairs                                               HON 5400 Series Task Chairs for Big and Tall 2803.920     0.0000
+US-2016-164196 2016-11-11 Central       Furniture       Tables                                                               Balt Solid Wood Round Tables 2678.940   241.1046
+CA-2015-111038 2015-12-01    West       Furniture       Chairs                                                 GuestStacker Chair with Chrome Finish Legs 2676.672   267.6672
+CA-2017-123967 2017-11-01    West       Furniture       Tables                                                              Hon 94000 Series Round Tables 2665.620   239.9058
+CA-2015-160227 2015-11-02    East       Furniture       Chairs                                                                   Hon Olson Stacker Chairs 2621.322   553.3902
+
+### Q8: High-value profitable Technology orders in West or East (AND + IN + comparison)
+Rows returned: 220 | Columns: ['order_id', 'order_date', 'customer_name', 'segment', 'city', 'state', 'region', 'sub_category', 'product_name', 'sales', 'quantity', 'discount', 'profit']
+      order_id order_date      customer_name     segment          city        state region sub_category                                              product_name     sales  quantity  discount    profit
+CA-2017-140151 2017-03-23       Raymond Buch    Consumer       Seattle   Washington   West      Copiers                     Canon imageCLASS 2200 Advanced Copier 13999.960         4       0.0 6719.9808
+CA-2017-127180 2017-10-22       Tom Ashbrook Home Office New York City     New York   East      Copiers                     Canon imageCLASS 2200 Advanced Copier 11199.968         4       0.2 3919.9888
+CA-2017-166709 2017-11-17       Hunter Lopez    Consumer        Newark     Delaware   East      Copiers                     Canon imageCLASS 2200 Advanced Copier 10499.970         3       0.0 5039.9856
+US-2016-107440 2016-04-16       Bill Shonely   Corporate      Lakewood   New Jersey   East     Machines          3D Systems Cube Printer, 2nd Generation, Magenta  9099.930         7       0.0 2365.9818
+CA-2016-143714 2016-05-23 Christopher Conant    Consumer  Philadelphia Pennsylvania   East      Copiers                     Canon imageCLASS 2200 Advanced Copier  8399.976         4       0.4 1119.9968
+CA-2014-145541 2014-12-14   Tom Boeckenhauer    Consumer New York City     New York   East     Machines HP Designjet T520 Inkjet Large Format Printer - 24" Color  6999.960         4       0.0 2239.9872
+US-2016-140158 2016-10-04      Daniel Raglin Home Office    Providence Rhode Island   East      Copiers                      Hewlett Packard LaserJet 3310 Copier  5399.910         9       0.0 2591.9568
+CA-2017-143112 2017-10-05       Todd Sumrall   Corporate New York City     New York   East     Machines          3D Systems Cube Printer, 2nd Generation, Magenta  5199.960         4       0.0 1351.9896
+US-2016-143819 2016-03-01      Karen Daniels    Consumer       Yonkers     New York   East     Machines                         Ativa V4110MDD Micro-Cut Shredder  4899.930         7       0.0 2400.9657
+CA-2017-149881 2017-04-01      Nick Crebassa   Corporate San Francisco   California   West     Machines                 Cubify CubeX 3D Printer Double Head Print  4799.984         2       0.2  359.9988
+CA-2015-114811 2015-11-08      Keith Dawkins   Corporate New York City     New York   East     Machines                         Zebra ZM400 Thermal Label Printer  4643.800         4       0.0 2229.0240
+CA-2014-144624 2014-11-19        John Murray    Consumer     Jamestown     New York   East       Phones                                            Apple iPhone 5  4548.810         7       0.0 1228.1787
+CA-2016-100300 2016-06-24          Max Jones    Consumer     San Diego   California   West     Machines                                     Okidata MB760 Printer  4476.800         4       0.2  503.6400
+CA-2016-159016 2016-03-10     Karen Ferguson Home Office   Los Angeles   California   West       Phones                                            Apple iPhone 5  4158.912         8       0.2  363.9048
+CA-2016-128818 2016-05-07    Caroline Jumper    Consumer New York City     New York   East     Machines                               Bady BDG101FRU Card Printer  3999.950         5       0.0 1159.9855
+... (205 more rows omitted from preview)
+
+### Q9: Data quality check using IS NULL (verify completeness of key numeric fields)
+Rows returned: 1 | Columns: ['null_order_id', 'null_order_date', 'null_sales', 'null_profit', 'null_postal_code']
+ null_order_id  null_order_date  null_sales  null_profit  null_postal_code
+             0                0           0            0                 0
+
+### Q10: Find loss-making orders with heavy discounting (WHERE + AND + NOT)
+Rows returned: 15 | Columns: ['order_id', 'order_date', 'region', 'category', 'sub_category', 'sales', 'discount', 'profit']
+      order_id order_date  region        category sub_category    sales  discount     profit
+CA-2016-108196 2016-11-25    East      Technology     Machines 4499.985       0.7 -6599.9780
+US-2017-168116 2017-11-04   South      Technology     Machines 7999.980       0.5 -3839.9904
+CA-2014-169019 2014-07-26 Central Office Supplies      Binders 2177.584       0.8 -3701.8928
+US-2017-122714 2017-12-07 Central Office Supplies      Binders 1889.990       0.8 -2929.4845
+CA-2015-147830 2015-12-15    East      Technology     Machines 1799.994       0.7 -2639.9912
+CA-2017-131254 2017-11-19 Central Office Supplies      Binders 1525.188       0.8 -2287.7820
+CA-2015-116638 2015-01-28   South       Furniture       Tables 4297.644       0.4 -1862.3124
+CA-2016-130946 2016-04-08 Central Office Supplies      Binders 1088.792       0.8 -1850.9464
+US-2015-150630 2015-09-17    East       Furniture    Bookcases 3083.430       0.5 -1665.0522
+CA-2014-165309 2014-11-11 Central Office Supplies      Binders  896.990       0.8 -1480.0335
+CA-2014-139892 2014-09-08 Central      Technology     Machines 8159.952       0.4 -1359.9920
+CA-2017-128363 2017-08-13   South Office Supplies      Binders 1614.582       0.7 -1237.8462
+CA-2015-140025 2015-04-07 Central Office Supplies   Appliances  463.248       0.8 -1181.2824
+US-2017-148551 2017-01-12 Central Office Supplies      Binders  760.980       0.8 -1141.4700
+CA-2015-155600 2015-12-04   South Office Supplies      Binders 1598.058       0.7 -1065.3720
+
+### Q11: Orders placed in Q4 2017 using BETWEEN on ISO dates
+Rows returned: 15 | Columns: ['order_id', 'order_date', 'region', 'segment', 'sales', 'profit']
+      order_id order_date  region     segment    sales     profit
+CA-2017-113418 2017-10-01    East Home Office 1704.890   767.2005
+CA-2017-156951 2017-10-01    West   Corporate  451.152     0.0000
+CA-2017-129378 2017-10-01    West    Consumer  241.960    60.4900
+CA-2017-129378 2017-10-01    West    Consumer  108.608     9.5032
+CA-2017-117807 2017-10-01 Central    Consumer  104.850    50.3280
+US-2017-139577 2017-10-01    West Home Office  104.750    21.9975
+CA-2017-156951 2017-10-01    West   Corporate   91.840    45.0016
+CA-2017-156951 2017-10-01    West   Corporate   81.088    27.3672
+CA-2017-129378 2017-10-01    West    Consumer   61.776    20.8494
+CA-2017-156951 2017-10-01    West   Corporate   19.440     9.3312
+CA-2017-152275 2017-10-01 Central   Corporate    6.672     0.5004
+CA-2017-129378 2017-10-01    West    Consumer    1.440     0.5040
+US-2017-162558 2017-10-02   South Home Office 2314.116 -1002.7836
+CA-2017-105914 2017-10-02    West Home Office 1575.140   204.7682
+CA-2017-137414 2017-10-02    West    Consumer  369.160    32.3015
+
+### Q12: NSE 500 stocks trading within 10% of their 52-week high (derived expression in WHERE)
+Rows returned: 15 | Columns: ['symbol', 'company_name', 'industry', 'last_price_inr', 'high_52w', 'pct_of_52w_high']
+symbol          company_name  industry  last_price_inr  high_52w  pct_of_52w_high
+SYN136 Synthetic Company 136   Telecom          107.76    110.11            97.87
+SYN400 Synthetic Company 400    Metals          360.60    369.15            97.68
+SYN016  Synthetic Company 16   Banking          532.82    545.61            97.66
+SYN455 Synthetic Company 455        IT         1778.13   1821.22            97.63
+SYN236 Synthetic Company 236    Pharma          316.04    324.08            97.52
+SYN291 Synthetic Company 291   Banking          343.67    353.05            97.34
+SYN474 Synthetic Company 474        IT          787.60    809.47            97.30
+SYN266 Synthetic Company 266    Pharma         1129.99   1166.81            96.84
+SYN401 Synthetic Company 401 Chemicals          470.46    485.91            96.82
+SYN039  Synthetic Company 39    Metals          353.38    365.24            96.75
+SYN085  Synthetic Company 85      FMCG          318.05    328.74            96.75
+SYN116 Synthetic Company 116      Auto          529.11    547.11            96.71
+SYN299 Synthetic Company 299   Banking          444.18    460.81            96.39
+SYN356 Synthetic Company 356      FMCG         1635.01   1697.09            96.34
+SYN223 Synthetic Company 223      FMCG          881.65    916.96            96.15

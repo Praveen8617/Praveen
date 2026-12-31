@@ -1,0 +1,122 @@
+Execution log for queries_day3.sql
+Database: week1_analytics.db (SQLite 3.50.4)
+Queries executed: 9
+================================================================================
+
+### Q1: Overall executive KPI summary across Superstore (COUNT, SUM, AVG, MIN, MAX)
+Rows returned: 1 | Columns: ['total_order_lines', 'unique_orders', 'unique_customers', 'total_units_sold', 'total_revenue', 'total_profit', 'avg_line_sales', 'min_line_sales', 'max_line_sales', 'profit_margin_pct']
+ total_order_lines  unique_orders  unique_customers  total_units_sold  total_revenue  total_profit  avg_line_sales  min_line_sales  max_line_sales  profit_margin_pct
+              9994           5009               793             37873     2297200.86     286397.02          229.86            0.44        22638.48              12.47
+
+### Q2: Regional KPIs — Revenue, Quantity, Profit, Margin by Region
+Rows returned: 4 | Columns: ['region', 'unique_orders', 'total_quantity', 'total_revenue', 'total_profit', 'avg_discount_pct', 'profit_margin_pct']
+ region  unique_orders  total_quantity  total_revenue  total_profit  avg_discount_pct  profit_margin_pct
+   West           1611           12266      725457.82     108418.45             10.93              14.94
+   East           1401           10618      678781.24      91522.78             14.54              13.48
+Central           1175            8780      501239.89      39706.36             24.04               7.92
+  South            822            6209      391721.91      46749.43             14.73              11.93
+
+### Q3: Revenue & Margin grouped by Region and Category
+Rows returned: 12 | Columns: ['region', 'category', 'line_items', 'units_sold', 'total_revenue', 'total_profit', 'profit_margin_pct']
+ region        category  line_items  units_sold  total_revenue  total_profit  profit_margin_pct
+Central      Technology         420        1544      170416.31      33697.43              19.77
+Central Office Supplies        1422        5409      167026.42       8879.98               5.32
+Central       Furniture         481        1827      163797.16      -2871.05              -1.75
+   East      Technology         535        1942      264973.98      47462.04              17.91
+   East       Furniture         601        2214      208291.20       3046.17               1.46
+   East Office Supplies        1712        6462      205516.05      41014.58              19.96
+  South      Technology         293        1118      148771.91      19991.83              13.44
+  South Office Supplies         995        3800      125651.31      19986.39              15.91
+  South       Furniture         332        1291      117298.68       6771.21               5.77
+   West       Furniture         707        2696      252612.74      11504.95               4.55
+   West      Technology         599        2335      251991.83      44303.65              17.58
+   West Office Supplies        1897        7235      220853.25      52609.85              23.82
+
+### Q4: Top 10 Products by Sales Quantity (Project Task deliverable)
+Rows returned: 10 | Columns: ['product_id', 'product_name', 'category', 'sub_category', 'total_quantity', 'total_revenue', 'total_profit']
+     product_id                                               product_name        category sub_category  total_quantity  total_revenue  total_profit
+TEC-AC-10003832          Imation 16GB Mini TravelDrive USB 2.0 Flash Drive      Technology  Accessories              75       11203.76       1987.93
+OFF-PA-10001970                                                 Xerox 1881 Office Supplies        Paper              70        2167.35       1006.44
+OFF-BI-10001524 GBC Premium Transparent Covers with Diagonal Lined Pattern Office Supplies      Binders              67         780.46         49.51
+FUR-CH-10002647                 Situations Contoured Folding Chairs, 4/Set       Furniture       Chairs              64        3641.27        234.23
+OFF-BI-10002026                                    Avery Arch Ring Binders Office Supplies      Binders              64        2068.82        349.63
+FUR-TA-10001095                         Chromcraft Round Conference Tables       Furniture       Tables              61        8209.06       -189.98
+TEC-AC-10002049 Plantronics Savi W720 Multi-Device Wireless Headset System      Technology  Accessories              60       13756.54       4425.34
+FUR-CH-10003774            Global Wood Trimmed Manager's Task Chair, Khaki       Furniture       Chairs              59        4166.88       -503.12
+OFF-BI-10004728        Wilson Jones Turn Tabs Binder Tool for Ring Binders Office Supplies      Binders              59         212.08         58.51
+FUR-FU-10001473                                    DAX Wood Document Frame       Furniture  Furnishings              57         839.68        176.32
+
+### Q5: Filter low-revenue or loss-making sub-categories using HAVING
+Rows returned: 9 | Columns: ['category', 'sub_category', 'line_items', 'total_revenue', 'total_profit', 'avg_discount_pct']
+       category sub_category  line_items  total_revenue  total_profit  avg_discount_pct
+      Furniture       Tables         319      206965.53     -17725.48             26.13
+      Furniture    Bookcases         228      114880.00      -3472.56             21.11
+Office Supplies     Supplies         190       46673.54      -1189.10              7.68
+Office Supplies    Fasteners         217        3024.28        949.52              8.20
+Office Supplies       Labels         364       12486.31       5546.25              6.87
+Office Supplies          Art         796       27118.79       6527.79              7.49
+Office Supplies    Envelopes         254       16476.40       6964.18              8.03
+      Furniture  Furnishings         957       91705.16      13059.14             13.83
+Office Supplies        Paper        1370       78479.21      34053.57              7.49
+
+### Q6: Monthly revenue aggregation grouped by Year-Month (d.year_month)
+Rows returned: 48 | Columns: ['year_month', 'orders', 'units_sold', 'monthly_revenue', 'monthly_profit']
+year_month  orders  units_sold  monthly_revenue  monthly_profit
+   2014-01      32         284         14236.90         2450.19
+   2014-02      28         159          4519.89          862.31
+   2014-03      71         585         55691.01          498.73
+   2014-04      66         536         28295.35         3488.84
+   2014-05      69         466         23648.29         2738.71
+   2014-06      66         521         34595.13         4976.52
+   2014-07      65         550         33946.39         -841.48
+   2014-08      72         609         27909.47         5318.10
+   2014-09     130        1000         81777.35         8328.10
+   2014-10      78         573         31453.39         3448.26
+   2014-11     151        1219         78628.72         9292.13
+   2014-12     141        1079         69545.62         8983.57
+   2015-01      29         236         18174.08        -3281.01
+   2015-02      36         239         11951.41         2813.85
+   2015-03      79         515         38726.25         9732.10
+... (33 more rows omitted from preview)
+
+### Q7: NSE 500 Industry Summary (COUNT, SUM, AVG, MIN, MAX)
+Rows returned: 10 | Columns: ['industry', 'company_count', 'total_mcap_cr', 'avg_mcap_cr', 'avg_pe', 'min_roe_pct', 'max_roe_pct', 'avg_debt_to_equity']
+ industry  company_count  total_mcap_cr  avg_mcap_cr  avg_pe  min_roe_pct  max_roe_pct  avg_debt_to_equity
+  Telecom             58      1674403.0     28869.02   23.67         -2.7         32.4                0.69
+   Metals             57       890092.0     15615.65   10.87          2.8         28.2                0.68
+  Banking             48       873900.0     18206.25   16.86          4.2         35.5                0.60
+   Pharma             45       786569.0     17479.31   25.10          0.1         28.7                0.61
+       IT             50       700626.0     14012.52   27.37          4.2         30.1                0.65
+   Energy             53       644796.0     12165.96   24.79         -2.9         27.3                0.58
+   Cement             47       621831.0     13230.45   24.36         -6.0         33.3                0.69
+     FMCG             61       619536.0     10156.33   45.08          1.8         28.8                0.67
+     Auto             43       562336.0     13077.58   22.32         -1.6         32.3                0.70
+Chemicals             38       315736.0      8308.84   23.64         -3.1         27.9                0.56
+
+### Q8: NSE 500 industries with average ROE above 15% and at least 45 companies (HAVING)
+Rows returned: 4 | Columns: ['industry', 'company_count', 'avg_roe_pct', 'avg_pe_ratio']
+industry  company_count  avg_roe_pct  avg_pe_ratio
+ Telecom             58        16.08         23.67
+  Energy             53        15.77         24.79
+      IT             50        15.38         27.37
+    FMCG             61        15.24         45.08
+
+### Q9: Window Function — Monthly revenue with cumulative running SUM() OVER() and MoM growth
+Rows returned: 48 | Columns: ['year_month', 'monthly_revenue', 'prev_month_revenue', 'mom_growth_pct', 'cumulative_revenue']
+year_month  monthly_revenue  prev_month_revenue  mom_growth_pct  cumulative_revenue
+   2014-01         14236.90                 NaN             NaN            14236.90
+   2014-02          4519.89            14236.90          -68.25            18756.79
+   2014-03         55691.01             4519.89         1132.13            74447.80
+   2014-04         28295.35            55691.01          -49.19           102743.15
+   2014-05         23648.29            28295.35          -16.42           126391.44
+   2014-06         34595.13            23648.29           46.29           160986.57
+   2014-07         33946.39            34595.13           -1.88           194932.96
+   2014-08         27909.47            33946.39          -17.78           222842.43
+   2014-09         81777.35            27909.47          193.01           304619.78
+   2014-10         31453.39            81777.35          -61.54           336073.17
+   2014-11         78628.72            31453.39          149.98           414701.89
+   2014-12         69545.62            78628.72          -11.55           484247.51
+   2015-01         18174.08            69545.62          -73.87           502421.59
+   2015-02         11951.41            18174.08          -34.24           514373.00
+   2015-03         38726.25            11951.41          224.03           553099.25
+... (33 more rows omitted from preview)

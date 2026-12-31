@@ -1,0 +1,13 @@
+region,category,order_lines,unique_orders,total_quantity,total_sales,total_profit,avg_discount_pct,profit_margin_pct
+Central,Technology,420,356,1544,170416.31,33697.43,13.31,19.77
+Central,Office Supplies,1422,880,5409,167026.42,8879.98,25.27,5.32
+Central,Furniture,481,403,1827,163797.16,-2871.05,29.74,-1.75
+East,Technology,535,443,1942,264973.98,47462.04,14.34,17.91
+East,Furniture,601,488,2214,208291.2,3046.17,15.41,1.46
+East,Office Supplies,1712,1074,6462,205516.06,41014.58,14.29,19.96
+South,Technology,293,255,1118,148771.91,19991.83,10.78,13.44
+South,Office Supplies,995,619,3800,125651.31,19986.39,16.74,15.91
+South,Furniture,332,278,1291,117298.68,6771.21,12.15,5.77
+West,Furniture,707,595,2696,252612.74,11504.95,13.14,4.55
+West,Technology,599,490,2335,251991.83,44303.65,13.39,17.58
+West,Office Supplies,1897,1169,7235,220853.25,52609.85,9.34,23.82

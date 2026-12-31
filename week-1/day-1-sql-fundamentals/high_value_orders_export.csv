@@ -1,0 +1,221 @@
+order_id,order_date,customer_name,segment,city,state,region,sub_category,product_name,sales,quantity,discount,profit
+CA-2017-140151,2017-03-23,Raymond Buch,Consumer,Seattle,Washington,West,Copiers,Canon imageCLASS 2200 Advanced Copier,13999.96,4,0.0,6719.9808
+CA-2017-127180,2017-10-22,Tom Ashbrook,Home Office,New York City,New York,East,Copiers,Canon imageCLASS 2200 Advanced Copier,11199.968,4,0.2,3919.9888
+CA-2017-166709,2017-11-17,Hunter Lopez,Consumer,Newark,Delaware,East,Copiers,Canon imageCLASS 2200 Advanced Copier,10499.97,3,0.0,5039.9856
+US-2016-107440,2016-04-16,Bill Shonely,Corporate,Lakewood,New Jersey,East,Machines,"3D Systems Cube Printer, 2nd Generation, Magenta",9099.93,7,0.0,2365.9818
+CA-2016-143714,2016-05-23,Christopher Conant,Consumer,Philadelphia,Pennsylvania,East,Copiers,Canon imageCLASS 2200 Advanced Copier,8399.976,4,0.4,1119.9968
+CA-2014-145541,2014-12-14,Tom Boeckenhauer,Consumer,New York City,New York,East,Machines,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",6999.96,4,0.0,2239.9872
+US-2016-140158,2016-10-04,Daniel Raglin,Home Office,Providence,Rhode Island,East,Copiers,Hewlett Packard LaserJet 3310 Copier,5399.91,9,0.0,2591.9568
+CA-2017-143112,2017-10-05,Todd Sumrall,Corporate,New York City,New York,East,Machines,"3D Systems Cube Printer, 2nd Generation, Magenta",5199.96,4,0.0,1351.9896
+US-2016-143819,2016-03-01,Karen Daniels,Consumer,Yonkers,New York,East,Machines,Ativa V4110MDD Micro-Cut Shredder,4899.93,7,0.0,2400.9657
+CA-2017-149881,2017-04-01,Nick Crebassa,Corporate,San Francisco,California,West,Machines,Cubify CubeX 3D Printer Double Head Print,4799.984,2,0.2,359.9988
+CA-2015-114811,2015-11-08,Keith Dawkins,Corporate,New York City,New York,East,Machines,Zebra ZM400 Thermal Label Printer,4643.8,4,0.0,2229.024
+CA-2014-144624,2014-11-19,John Murray,Consumer,Jamestown,New York,East,Phones,Apple iPhone 5,4548.81,7,0.0,1228.1787
+CA-2016-100300,2016-06-24,Max Jones,Consumer,San Diego,California,West,Machines,Okidata MB760 Printer,4476.8,4,0.2,503.64
+CA-2016-159016,2016-03-10,Karen Ferguson,Home Office,Los Angeles,California,West,Phones,Apple iPhone 5,4158.912,8,0.2,363.9048
+CA-2016-128818,2016-05-07,Caroline Jumper,Consumer,New York City,New York,East,Machines,Bady BDG101FRU Card Printer,3999.95,5,0.0,1159.9855
+CA-2014-164973,2014-11-04,Nathan Mautz,Home Office,New York City,New York,East,Machines,Canon imageCLASS MF7460 Monochrome Digital Laser Multifunction Copier,3991.98,2,0.0,1995.99
+CA-2017-165323,2017-06-17,Steven Roelle,Home Office,New York City,New York,East,Machines,Hewlett-Packard Desktjet 6988DT Refurbished Printer,3404.5,5,0.0,1668.205
+CA-2017-133865,2017-05-08,Penelope Sewall,Home Office,Los Angeles,California,West,Copiers,Canon Imageclass D680 Copier / Fax,3359.952,6,0.2,1049.985
+CA-2016-169663,2016-03-10,Rick Huthwaite,Home Office,Los Angeles,California,West,Machines,Okidata MB760 Printer,3357.6,3,0.2,377.73
+CA-2016-145625,2016-09-11,Kelly Collister,Consumer,San Diego,California,West,Accessories,Logitech P710e Mobile Speakerphone,3347.37,13,0.0,636.0003
+CA-2015-111829,2015-03-19,Fred Hopkins,Corporate,Seattle,Washington,West,Copiers,Canon PC940 Copier,3149.93,7,0.0,1480.4671
+CA-2016-160717,2016-06-06,Maria Etezadi,Home Office,Santa Barbara,California,West,Phones,Samsung Galaxy Mega 6.3,3023.928,9,0.2,226.7946
+CA-2017-127432,2017-01-22,Alan Dominguez,Home Office,Great Falls,Montana,West,Copiers,Canon Image Class D660 Copier,2999.95,5,0.0,1379.977
+CA-2015-149846,2015-05-22,Sarah Brown,Consumer,Los Angeles,California,West,Machines,Zebra GX420t Direct Thermal/Thermal Transfer Printer,2973.32,7,0.2,334.4985
+CA-2017-145219,2017-12-24,Robert Marley,Home Office,Los Angeles,California,West,Copiers,Hewlett Packard LaserJet 3310 Copier,2879.952,6,0.2,1007.9832
+CA-2014-160766,2014-09-14,Darrin Martin,Consumer,New York City,New York,East,Machines,Ativa V4110MDD Micro-Cut Shredder,2799.96,4,0.0,1371.9804
+CA-2016-135265,2016-07-07,Christopher Conant,Consumer,Los Angeles,California,West,Copiers,Canon PC1060 Personal Laser Copier,2799.96,5,0.2,944.9865
+CA-2016-129630,2016-09-04,Ionia McGrath,Consumer,San Francisco,California,West,Copiers,Canon PC1060 Personal Laser Copier,2799.96,5,0.2,944.9865
+US-2015-160857,2015-05-08,Natalie Webber,Consumer,New York City,New York,East,Copiers,Sharp AL-1530CS Digital Copier,2799.944,7,0.2,1014.9797
+US-2016-116729,2016-12-25,Grace Kelly,Corporate,Los Angeles,California,West,Phones,Samsung Galaxy Note 2,2575.944,7,0.2,257.5944
+CA-2015-135580,2015-12-30,Clay Ludtke,Consumer,Los Angeles,California,West,Machines,Zebra GX420t Direct Thermal/Thermal Transfer Printer,2548.56,6,0.2,286.713
+US-2017-135013,2017-07-24,Harold Ryan,Corporate,Huntington Beach,California,West,Copiers,Hewlett Packard LaserJet 3310 Copier,2399.96,5,0.2,839.986
+CA-2017-127180,2017-10-22,Tom Ashbrook,Home Office,New York City,New York,East,Phones,Polycom CX600 IP Phone VoIP phone,2399.6,8,0.0,647.892
+CA-2016-107202,2016-05-21,Linda Cazamias,Corporate,Sparks,Nevada,West,Machines,Panasonic KX MB2061 Multifunction Printer,2396.4,10,0.2,179.73
+CA-2017-168109,2017-07-03,Jim Kriz,Home Office,Seattle,Washington,West,Machines,Okidata MB491 Multifunction Printer,2395.2,6,0.2,209.58
+CA-2015-169796,2015-11-09,Dean percer,Home Office,New York City,New York,East,Machines,Zebra ZM400 Thermal Label Printer,2321.9,2,0.0,1114.512
+CA-2015-124891,2015-07-31,Rick Hansen,Consumer,New York City,New York,East,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,2309.65,7,0.0,762.1845
+US-2016-113677,2016-11-13,Corinna Mitchell,Home Office,New York City,New York,East,Phones,Xiaomi Mi3,2279.96,4,0.0,592.7896
+US-2015-134558,2015-12-19,Peter McVee,Home Office,Dover,New Hampshire,East,Accessories,Logitech diNovo Edge Keyboard,2249.91,9,0.0,517.4793
+CA-2015-147830,2015-12-15,Natalie Fritzler,Consumer,Newark,Ohio,East,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,2025.36,6,0.2,607.608
+CA-2016-157791,2016-12-23,Carol Adams,Corporate,Warwick,Rhode Island,East,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,1999.96,4,0.0,899.982
+CA-2014-134313,2014-11-01,Russell Applegate,Consumer,Denver,Colorado,West,Phones,ClearOne CHATAttach 160 - speaker phone,1983.968,4,0.2,247.996
+CA-2017-123372,2017-11-28,Deirdre Greer,Corporate,New York City,New York,East,Phones,Google Nexus 5,1979.89,11,0.0,494.9725
+CA-2015-121797,2015-01-30,Charles Crestani,Consumer,Los Angeles,California,West,Machines,Bady BDG101FRU Card Printer,1919.976,3,0.2,215.9973
+CA-2017-136308,2017-11-16,Mitch Willingham,Corporate,San Francisco,California,West,Machines,Bady BDG101FRU Card Printer,1919.976,3,0.2,215.9973
+US-2015-128090,2015-08-16,John Murray,Consumer,Phoenix,Arizona,West,Phones,Samsung Galaxy S4 Mini,1879.96,5,0.2,211.4955
+CA-2014-116666,2014-05-08,Kean Thornton,Consumer,Philadelphia,Pennsylvania,East,Copiers,Hewlett Packard LaserJet 3310 Copier,1799.97,5,0.4,239.996
+US-2014-135972,2014-09-21,Jack Garza,Consumer,Des Moines,Washington,West,Copiers,Canon PC1080F Personal Copier,1799.97,3,0.0,701.9883
+CA-2015-130659,2015-12-04,Maribeth Schnelling,Consumer,New York City,New York,East,Phones,Wilson SignalBoost 841262 DB PRO Amplifier Kit,1799.75,5,0.0,539.925
+CA-2017-113418,2017-10-01,Corinna Mitchell,Home Office,New York City,New York,East,Machines,Fellowes Powershred HS-440 4-Sheet High Security Shredder,1704.89,11,0.0,767.2005
+CA-2014-133592,2014-12-31,Katherine Murray,Home Office,Providence,Rhode Island,East,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,1687.8,4,0.0,742.632
+CA-2017-168109,2017-07-03,Jim Kriz,Home Office,Seattle,Washington,West,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,1687.8,4,0.0,742.632
+CA-2014-131387,2014-04-28,Arianne Irving,Consumer,San Francisco,California,West,Phones,Samsung Galaxy Mega 6.3,1679.96,5,0.2,125.997
+CA-2016-153598,2016-12-03,Neoma Murray,Consumer,Los Angeles,California,West,Accessories,Logitech Z-906 Speaker sys - home theater - 5.1-CH,1649.95,5,0.0,659.98
+US-2017-167318,2017-07-26,George Zrebassa,Corporate,Los Angeles,California,West,Accessories,Logitech Z-906 Speaker sys - home theater - 5.1-CH,1649.95,5,0.0,659.98
+CA-2017-118724,2017-07-21,Anthony Rawles,Corporate,Concord,California,West,Phones,Polycom SoundPoint IP 450 VoIP phone,1626.192,9,0.2,121.9644
+US-2015-127040,2015-12-06,Speros Goranitis,Consumer,New York City,New York,East,Accessories,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),1619.91,9,0.0,97.1946
+CA-2016-139997,2016-07-01,Eugene Moren,Home Office,Lehi,Utah,West,Copiers,Hewlett Packard 310 Color Digital Copier,1499.95,5,0.0,449.985
+CA-2017-121027,2017-08-18,Helen Wasserman,Corporate,Seattle,Washington,West,Accessories,Imation Bio 8GB USB Flash Drive Imation Corp,1496.16,9,0.0,224.424
+US-2015-163279,2015-03-22,Justin Deggeller,Corporate,San Diego,California,West,Phones,ClearOne CHATAttach 160 - speaker phone,1487.976,3,0.2,185.997
+CA-2016-147417,2016-07-25,Christy Brittain,Consumer,Columbus,Ohio,East,Copiers,Hewlett Packard LaserJet 3310 Copier,1439.976,4,0.4,191.9968
+CA-2014-103310,2014-05-10,Greg Matthias,Consumer,San Jose,California,West,Phones,Wilson Electronics DB Pro Signal Booster,1432.0,5,0.2,125.3
+CA-2015-113145,2015-11-01,Valerie Dominguez,Consumer,New York City,New York,East,Accessories,Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset,1399.93,7,0.0,601.9699
+CA-2017-143686,2017-05-14,Pauline Johnson,Consumer,Santa Ana,California,West,Accessories,Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset,1399.93,7,0.0,601.9699
+CA-2015-124450,2015-04-27,Greg Tran,Consumer,Washington,District of Columbia,East,Machines,Cisco SPA525G2 5-Line IP Phone,1379.92,8,0.0,648.5624
+CA-2014-125997,2014-09-20,Mitch Webber,Consumer,New York City,New York,East,Phones,Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System,1349.91,9,0.0,661.4559
+CA-2016-165848,2016-06-04,Edward Nazzal,Consumer,New York City,New York,East,Machines,Panasonic KX MC6040 Color Laser Multifunction Printer,1349.85,3,0.0,364.4595
+CA-2014-128146,2014-06-21,Dave Brooks,Consumer,Lakewood,New Jersey,East,Phones,Wireless Extenders zBoost YX545 SOHO Signal Booster,1322.93,7,0.0,357.1911
+CA-2017-127397,2017-02-24,Erin Smith,Corporate,Philadelphia,Pennsylvania,East,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,1319.8,5,0.2,214.4675
+CA-2017-100111,2017-09-20,Seth Vernon,Consumer,New York City,New York,East,Phones,Apple iPhone 5,1299.66,2,0.0,350.9082
+CA-2015-164882,2015-10-31,Sandra Glassco,Consumer,Redlands,California,West,Phones,Polycom SoundStation2 EX Conference phone,1295.84,4,0.2,145.782
+US-2016-150140,2016-04-06,Valerie Mitchum,Home Office,Burlington,Vermont,East,Phones,Nortel Meridian M5316 Digital phone,1294.75,5,0.0,336.635
+CA-2017-162015,2017-07-11,Karen Bern,Corporate,Los Angeles,California,West,Accessories,Logitech P710e Mobile Speakerphone,1287.45,5,0.0,244.6155
+CA-2017-116988,2017-06-27,Pauline Webber,Corporate,Seattle,Washington,West,Accessories,Logitech P710e Mobile Speakerphone,1287.45,5,0.0,244.6155
+US-2014-131275,2014-03-18,Sample Company A,Home Office,Burbank,California,West,Machines,Swingline SM12-08 MicroCut Jam Free Shredder,1279.968,4,0.2,415.9896
+CA-2015-157084,2015-12-19,James Galang,Consumer,Los Angeles,California,West,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,1265.85,3,0.0,556.974
+CA-2017-111556,2017-11-20,Carlos Daly,Consumer,New York City,New York,East,Phones,Samsung Galaxy Mega 6.3,1259.97,3,0.0,327.5922
+CA-2015-109575,2015-09-18,Ken Heidel,Corporate,Clinton,Maryland,East,Phones,Polycom VVX 310 VoIP phone,1259.93,7,0.0,327.5818
+CA-2014-141796,2014-06-21,James Galang,Consumer,Long Beach,New York,East,Phones,Polycom SoundStation2 EX Conference phone,1214.85,3,0.0,352.3065
+CA-2015-140410,2015-11-03,Corinna Mitchell,Home Office,Los Angeles,California,West,Phones,Cisco IP Phone 7961G-GE VoIP phone,1212.848,7,0.2,106.1242
+CA-2017-151799,2017-12-14,Ben Ferrer,Home Office,Lawrence,Massachusetts,East,Copiers,Canon PC1080F Personal Copier,1199.98,2,0.0,467.9922
+CA-2016-121370,2016-11-14,Eugene Barchas,Consumer,Philadelphia,Pennsylvania,East,Copiers,Sharp AL-1530CS Digital Copier,1199.976,4,0.4,179.9964
+CA-2017-117457,2017-12-08,Keith Herrera,Consumer,San Francisco,California,West,Copiers,Sharp AL-1530CS Digital Copier,1199.976,3,0.2,434.9913
+CA-2014-131450,2014-08-08,Lena Radford,Consumer,San Diego,California,West,Copiers,Sharp AL-1530CS Digital Copier,1199.976,3,0.2,434.9913
+CA-2016-110499,2016-04-07,Yoseph Carroll,Corporate,San Francisco,California,West,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,1199.976,3,0.2,374.9925
+CA-2015-111780,2015-12-25,Ralph Arnett,Consumer,San Diego,California,West,Copiers,Brother DCP1000 Digital 3 in 1 Multifunction Machine,1199.96,5,0.2,224.9925
+CA-2017-130841,2017-07-28,Matt Hagelstein,Corporate,San Francisco,California,West,Phones,Wilson Electronics DB Pro Signal Booster,1145.6,4,0.2,100.24
+US-2017-166688,2017-05-20,Rick Duston,Consumer,Las Vegas,Nevada,West,Phones,Motorola L703CM,1123.128,9,0.2,70.1955
+CA-2015-142944,2015-03-06,John Lucas,Consumer,San Francisco,California,West,Copiers,Canon PC1060 Personal Laser Copier,1119.984,2,0.2,377.9946
+CA-2017-130036,2017-08-27,Ben Peterman,Corporate,Philadelphia,Pennsylvania,East,Accessories,Logitech Wireless Headset h800,1119.888,14,0.2,209.979
+CA-2017-108574,2017-10-07,Mike Gockenbach,Consumer,Los Angeles,California,West,Accessories,Logitech G19 Programmable Gaming Keyboard,1115.91,9,0.0,200.8638
+CA-2014-139192,2014-05-27,Lena Creighton,Consumer,San Francisco,California,West,Phones,Plantronics HL10 Handset Lifter,1113.504,12,0.2,125.2692
+CA-2017-150420,2017-06-03,Giulietta Dortch,Corporate,Bellingham,Washington,West,Accessories,Plantronics Audio 995 Wireless Stereo Headset,1099.5,10,0.0,362.835
+CA-2016-113607,2016-10-14,Pauline Webber,Corporate,New York City,New York,East,Phones,Motorola L703CM,1091.93,7,0.0,272.9825
+CA-2014-166471,2014-08-09,Matthew Grinstein,Home Office,Seattle,Washington,West,Phones,Cisco Unified IP Phone 7945G VoIP phone,1091.168,4,0.2,68.198
+CA-2016-126732,2016-09-02,Lena Radford,Consumer,Los Angeles,California,West,Phones,Cisco Unified IP Phone 7945G VoIP phone,1091.168,4,0.2,68.198
+CA-2014-138128,2014-12-09,Frank Preis,Consumer,Philadelphia,Pennsylvania,East,Copiers,Canon PC940 Copier,1079.976,4,0.4,125.9972
+CA-2017-152975,2017-09-14,Roger Barcio,Home Office,New York City,New York,East,Phones,Wilson SignalBoost 841262 DB PRO Amplifier Kit,1079.85,3,0.0,323.955
+CA-2014-154599,2014-04-12,Kean Nguyen,Corporate,Redondo Beach,California,West,Phones,Pyle PMP37LED,1075.088,14,0.2,94.0702
+CA-2017-162789,2017-09-22,Logan Currie,Consumer,New York City,New York,East,Accessories,WD My Passport Ultra 2TB Portable External Hard Drive,1071.0,9,0.0,171.36
+CA-2017-123085,2017-03-03,Ed Jacobs,Consumer,Los Angeles,California,West,Accessories,Imation Bio 2GB USB Flash Drive Imation Corp,1049.44,8,0.0,440.7648
+CA-2017-110443,2017-11-21,Chloris Kastensmidt,Consumer,Renton,Washington,West,Machines,"3D Systems Cube Printer, 2nd Generation, White",1039.992,1,0.2,103.9992
+CA-2016-155978,2016-08-01,Thomas Seio,Corporate,Riverside,California,West,Phones,Apple iPhone 5,1039.728,2,0.2,90.9762
+CA-2015-145758,2015-10-30,Barry Französisch,Corporate,New York City,New York,East,Machines,Star Micronics TSP100 TSP143LAN Receipt Printer,1035.8,4,0.0,269.308
+CA-2016-105816,2016-12-11,Janet Molinari,Corporate,New York City,New York,East,Phones,AT&T CL83451 4-Handset Telephone,1029.95,5,0.0,298.6855
+US-2014-119137,2014-07-23,Arthur Gainer,Consumer,Tucson,Arizona,West,Accessories,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,1023.936,8,0.2,179.1888
+CA-2014-103660,2014-08-25,Mitch Webber,Consumer,Seattle,Washington,West,Phones,Polycom VVX 310 VoIP phone,1007.944,7,0.2,75.5958
+CA-2016-140249,2016-09-27,Shaun Weien,Consumer,Seattle,Washington,West,Phones,Samsung Galaxy S4,1001.584,2,0.2,125.198
+CA-2016-166429,2016-09-02,Toby Gnade,Consumer,Des Moines,Washington,West,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,999.98,2,0.0,449.991
+CA-2015-158491,2015-06-04,Becky Pak,Consumer,Los Angeles,California,West,Accessories,Logitech Z-906 Speaker sys - home theater - 5.1-CH,989.97,3,0.0,395.988
+CA-2015-131338,2015-08-09,Naresj Patel,Consumer,New York City,New York,East,Phones,Panasonic KX-TG9471B,979.95,5,0.0,274.386
+CA-2017-100097,2017-11-26,Michael Nguyen,Consumer,New York City,New York,East,Phones,Plantronics Calisto P620-M USB Wireless Speakerphone System,979.95,5,0.0,264.5865
+CA-2017-167395,2017-12-02,Kunst Miller,Consumer,Lowell,Massachusetts,East,Phones,GE 30524EE4,979.95,5,0.0,284.1855
+CA-2015-137946,2015-09-01,Doug Bickford,Consumer,Los Angeles,California,West,Copiers,Hewlett Packard LaserJet 3310 Copier,959.984,2,0.2,335.9944
+CA-2014-126760,2014-07-26,Kunst Miller,Consumer,North Las Vegas,Nevada,West,Phones,Apple iPhone 5S,911.984,2,0.2,113.998
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,Los Angeles,California,West,Phones,Konftel 250 Conference phone - Charcoal black,911.424,4,0.2,68.3568
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,Los Angeles,California,West,Phones,Mitel 5320 IP Phone VoIP phone,907.152,6,0.2,90.7152
+CA-2017-160633,2017-11-16,Bill Stewart,Corporate,Bowling Green,Ohio,East,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,899.982,3,0.4,74.9985
+CA-2015-146486,2015-11-09,Dianna Vittorini,Consumer,Oceanside,New York,East,Accessories,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),899.95,5,0.0,53.997
+CA-2015-103933,2015-09-25,Dan Reichenbach,Corporate,New York City,New York,East,Accessories,Razer Kraken 7.1 Surround Sound Over Ear USB Gaming Headset,899.91,9,0.0,395.9604
+CA-2015-109638,2015-12-15,Joseph Holt,Consumer,Seattle,Washington,West,Accessories,Logitech G700s Rechargeable Gaming Mouse,899.91,9,0.0,377.9622
+CA-2017-130302,2017-09-14,Craig Yedwab,Corporate,Springfield,Ohio,East,Accessories,Logitech Wireless Gaming Headset G930,895.944,7,0.2,190.3881
+CA-2017-117212,2017-02-26,Bradley Talbott,Home Office,Los Angeles,California,West,Phones,Toshiba IPT2010-SD IP Telephone,889.536,8,0.2,66.7152
+CA-2016-127761,2016-11-10,Scott Williamson,Consumer,New York City,New York,East,Phones,BlackBerry Q10,881.93,7,0.0,220.4825
+CA-2015-140984,2015-09-14,Craig Carroll,Consumer,New York City,New York,East,Copiers,Sharp 1540cs Digital Laser Copier,879.984,2,0.2,329.994
+CA-2017-161956,2017-08-27,Dan Reichenbach,Corporate,Inglewood,California,West,Copiers,Sharp 1540cs Digital Laser Copier,879.984,2,0.2,329.994
+CA-2016-140382,2016-06-23,Ruben Dartt,Consumer,San Francisco,California,West,Phones,Nortel Meridian M3904 Professional Digital phone,862.344,7,0.2,97.0137
+CA-2015-145814,2015-11-19,Katherine Ducich,Consumer,New York City,New York,East,Phones,Aastra 6757i CT Wireless VoIP phone,861.76,4,0.0,249.9104
+CA-2017-122364,2017-09-24,Frank Atkinson,Corporate,Los Angeles,California,West,Phones,Wilson Electronics DB Pro Signal Booster,859.2,3,0.2,75.18
+CA-2016-108056,2016-09-29,Erin Smith,Corporate,Springfield,Oregon,West,Phones,Wilson Electronics DB Pro Signal Booster,859.2,3,0.2,75.18
+CA-2015-113152,2015-12-25,Jim Karlsson,Consumer,New York City,New York,East,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,843.9,2,0.0,371.316
+CA-2017-121027,2017-08-18,Helen Wasserman,Corporate,Seattle,Washington,West,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,843.9,2,0.0,371.316
+CA-2016-153682,2016-05-30,Brooke Gillingham,Corporate,Cincinnati,Ohio,East,Copiers,Canon Imageclass D680 Copier / Fax,839.988,2,0.4,69.999
+CA-2016-150350,2016-08-23,Maxwell Schwartz,Consumer,Seattle,Washington,West,Machines,Okidata C331dn Printer,837.6,3,0.2,62.82
+CA-2016-127649,2016-10-07,Dionis Lloyd,Corporate,Spokane,Washington,West,Machines,Okidata C331dn Printer,837.6,3,0.2,62.82
+CA-2014-140396,2014-11-20,Katharine Harms,Corporate,New York City,New York,East,Phones,Toshiba IPT2010-SD IP Telephone,833.94,6,0.0,216.8244
+CA-2014-125556,2014-11-14,Maris LaWare,Consumer,Fairfield,Connecticut,East,Phones,Polycom SoundPoint Pro SE-225 Corded phone,832.93,7,0.0,233.2204
+CA-2017-152912,2017-11-09,Brian Moss,Corporate,Columbia,Maryland,East,Accessories,Maxell iVDR EX 500GB Cartridge,826.62,3,0.0,355.4466
+CA-2015-110765,2015-10-16,Michael Paige,Corporate,New York City,New York,East,Phones,Mitel MiVoice 5330e IP Phone,824.97,3,0.0,214.4922
+CA-2017-151981,2017-08-06,Gary Mitchum,Home Office,Concord,New Hampshire,East,Phones,"Ativa D5772 2-Line 5.8GHz Digital Expandable Corded/Cordless Phone System with Answering & Caller ID/Call Waiting, Black/Silver",824.95,5,0.0,247.485
+US-2014-138247,2014-12-24,Ben Ferrer,Home Office,Los Angeles,California,West,Phones,Cisco Unified IP Phone 7945G VoIP phone,818.376,3,0.2,51.1485
+CA-2014-109897,2014-08-12,Ben Wallace,Consumer,San Francisco,California,West,Phones,BlackBerry Q10,806.336,8,0.2,50.396
+CA-2015-143105,2015-12-10,Matt Abelman,Home Office,New York City,New York,East,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,799.984,2,0.2,249.995
+CA-2017-104801,2017-02-13,Fred Harton,Consumer,Seattle,Washington,West,Accessories,Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset,799.96,4,0.0,343.9828
+CA-2014-121573,2014-11-03,Speros Goranitis,Consumer,New York City,New York,East,Phones,Panasonic KX-TG9471B,783.96,4,0.0,219.5088
+CA-2015-155306,2015-04-17,George Ashbrook,Consumer,San Francisco,California,West,Phones,Plantronics Calisto P620-M USB Wireless Speakerphone System,783.96,5,0.2,68.5965
+CA-2015-149846,2015-05-22,Sarah Brown,Consumer,Los Angeles,California,West,Phones,Aastra 57i VoIP phone,775.728,6,0.2,58.1796
+CA-2015-165050,2015-12-07,Alan Hwang,Consumer,New York City,New York,East,Phones,Digium D40 VoIP phone,773.94,6,0.0,224.4426
+CA-2014-127558,2014-11-15,Shahid Shariari,Consumer,Los Angeles,California,West,Accessories,Logitech P710e Mobile Speakerphone,772.47,3,0.0,146.7693
+CA-2016-133795,2016-12-18,Jeremy Ellison,Consumer,San Diego,California,West,Accessories,Logitech P710e Mobile Speakerphone,772.47,3,0.0,146.7693
+CA-2014-110786,2014-12-29,Anthony Johnson,Corporate,San Francisco,California,West,Machines,DYMO CardScan Personal V9 Business Card Scanner,767.952,6,0.2,287.982
+CA-2017-122504,2017-11-07,Deborah Brumfield,Home Office,Brentwood,California,West,Phones,"Plantronics CS 50-USB - headset - Convertible, Monaural",761.544,7,0.2,66.6351
+US-2014-167262,2014-10-31,Amy Cox,Consumer,Avondale,Arizona,West,Phones,Plantronics HL10 Handset Lifter,742.336,8,0.2,83.5128
+CA-2015-136469,2015-07-11,Todd Sumrall,Corporate,Wilmington,Delaware,East,Phones,Wilson Electronics DB Pro Signal Booster,716.0,2,0.0,193.32
+CA-2017-156776,2017-08-07,Jeremy Lonsdale,Consumer,Westminster,California,West,Phones,Polycom VoiceStation 500 Conference phone,707.88,3,0.2,44.2425
+CA-2014-144666,2014-11-09,Jeremy Pistek,Consumer,San Francisco,California,West,Phones,Samsung Galaxy Note 3,703.968,4,0.2,87.996
+CA-2017-107321,2017-08-31,Arthur Wiediger,Home Office,San Francisco,California,West,Phones,Aastra 6757i CT Wireless VoIP phone,689.408,4,0.2,77.5584
+CA-2016-158260,2016-11-04,Cindy Chapman,Consumer,San Diego,California,West,Machines,Okidata B400 Printer,686.4,2,0.2,77.22
+CA-2014-146969,2014-09-29,Arthur Prichep,Consumer,Los Angeles,California,West,Machines,Star Micronics TSP800 TSP847IIU Receipt Printer,686.32,2,0.2,223.054
+CA-2017-100524,2017-03-31,Chad McGuire,Consumer,New York City,New York,East,Phones,Polycom SoundPoint IP 450 VoIP phone,677.58,3,0.0,176.1708
+CA-2015-157084,2015-12-19,James Galang,Consumer,Los Angeles,California,West,Phones,ShoreTel ShorePhone IP 230 VoIP phone,675.96,5,0.2,84.495
+CA-2017-134915,2017-11-12,Eugene Moren,Home Office,Glendale,Arizona,West,Phones,Samsung Galaxy Mega 6.3,671.984,2,0.2,50.3988
+CA-2015-130113,2015-12-27,Aaron Hawkins,Corporate,San Francisco,California,West,Phones,Geemarc AmpliPOWER60,668.16,9,0.2,75.168
+CA-2014-125829,2014-11-04,William Brown,Consumer,Los Angeles,California,West,Phones,Polycom SoundPoint Pro SE-225 Corded phone,666.344,7,0.2,66.6344
+CA-2014-150798,2014-12-01,Joe Kamberova,Consumer,Columbus,Ohio,East,Copiers,Sharp 1540cs Digital Laser Copier,659.988,2,0.4,109.998
+US-2017-101539,2017-03-16,Valerie Mitchum,Home Office,Seattle,Washington,West,Phones,Mitel MiVoice 5330e IP Phone,659.976,3,0.2,49.4982
+CA-2017-103380,2017-11-21,Barry Franz,Home Office,Pasadena,California,West,Phones,Mitel MiVoice 5330e IP Phone,659.976,3,0.2,49.4982
+US-2015-126977,2015-09-17,Peter Fuller,Consumer,New York City,New York,East,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,659.9,2,0.0,217.767
+US-2016-163881,2016-11-24,Sung Pak,Corporate,Los Angeles,California,West,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,659.9,2,0.0,217.767
+US-2015-136987,2015-04-11,Andy Reiter,Consumer,Los Angeles,California,West,Copiers,Canon PC-428 Personal Copier,639.968,4,0.2,215.9892
+CA-2015-141040,2015-10-09,Tim Brockman,Consumer,New York City,New York,East,Phones,Jawbone JAMBOX Wireless Bluetooth Speaker,631.96,4,0.0,303.3408
+CA-2016-100510,2016-05-12,Harry Marie,Corporate,New York City,New York,East,Phones,Jawbone JAMBOX Wireless Bluetooth Speaker,631.96,4,0.0,303.3408
+CA-2017-119193,2017-12-22,Sally Knutson,Consumer,Toledo,Ohio,East,Phones,Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System,629.958,7,0.4,94.4937
+CA-2016-163804,2016-12-02,Deborah Brumfield,Home Office,Providence,Rhode Island,East,Phones,VTech DS6151,629.95,5,0.0,176.386
+CA-2017-159156,2017-11-13,Ken Brennan,Corporate,New York City,New York,East,Phones,Nokia Lumia 925,629.95,5,0.0,163.787
+CA-2014-125997,2014-09-20,Mitch Webber,Consumer,New York City,New York,East,Phones,Ooma Telo VoIP Home Phone System,629.95,5,0.0,157.4875
+CA-2015-127173,2015-09-26,Gene McClure,Consumer,Oceanside,New York,East,Machines,Ativa MDM8000 8-Sheet Micro-Cut Shredder,629.93,7,0.0,296.0671
+CA-2014-136399,2014-12-16,Chad Cunningham,Home Office,Los Angeles,California,West,Phones,GE 30524EE4,627.168,4,0.2,70.5564
+CA-2015-116876,2015-02-14,Ted Trevino,Consumer,Rochester,New York,East,Phones,Samsung Galaxy S4,625.99,1,0.0,187.797
+CA-2015-139248,2015-07-25,Russell D'Ascenzo,Consumer,Los Angeles,California,West,Phones,Motorola L703CM,623.96,5,0.2,38.9975
+CA-2016-135461,2016-02-07,Erica Bern,Corporate,Los Angeles,California,West,Phones,Motorola L703CM,623.96,5,0.2,38.9975
+CA-2014-130624,2014-06-21,Toby Braunhardt,Consumer,New York City,New York,East,Phones,GE 2-Jack Phone Line Splitter,617.97,3,0.0,160.6722
+CA-2017-157273,2017-01-30,Sam Zeldin,Home Office,Seattle,Washington,West,Phones,Mitel 5320 IP Phone VoIP phone,604.768,4,0.2,60.4768
+CA-2014-120838,2014-03-23,Patrick O'Donnell,Consumer,Los Angeles,California,West,Phones,Ooma Telo VoIP Home Phone System,604.752,6,0.2,37.797
+CA-2014-145254,2014-07-23,Nick Crebassa,Corporate,San Francisco,California,West,Phones,VTech DS6151,604.752,6,0.2,60.4752
+CA-2014-158372,2014-11-10,Ruben Dartt,Consumer,San Diego,California,West,Phones,Jabra SPEAK 410,601.536,8,0.2,60.1536
+US-2017-165358,2017-07-18,Seth Vernon,Consumer,Philadelphia,Pennsylvania,East,Copiers,Canon PC-428 Personal Copier,599.97,5,0.4,69.9965
+US-2015-166520,2015-07-16,Katrina Edelman,Corporate,New York City,New York,East,Accessories,Kensington Orbit Wireless Mobile Trackball for PC and Mac,599.9,10,0.0,191.968
+CA-2016-131835,2016-07-17,Matt Collister,Corporate,Perth Amboy,New Jersey,East,Phones,Bose SoundLink Bluetooth Speaker,597.0,3,0.0,280.59
+CA-2017-168655,2017-10-12,Michelle Lonsdale,Corporate,Albuquerque,New Mexico,West,Accessories,WD My Passport Ultra 2TB Portable External Hard Drive,595.0,5,0.0,95.2
+CA-2016-103464,2016-11-18,Patrick Gardner,Consumer,San Diego,California,West,Accessories,WD My Passport Ultra 2TB Portable External Hard Drive,595.0,5,0.0,95.2
+CA-2015-117800,2015-09-21,Tracy Hopkins,Home Office,Everett,Massachusetts,East,Phones,Polycom VoiceStation 500 Conference phone,589.9,2,0.0,147.475
+CA-2015-146255,2015-03-07,Eugene Moren,Home Office,Newark,Delaware,East,Phones,LG G3,587.97,3,0.0,170.5113
+CA-2014-162992,2014-12-19,Bart Pistole,Corporate,Los Angeles,California,West,Phones,Wi-Ex zBoost YX540 Cellular Phone Signal Booster,583.8,5,0.2,72.975
+CA-2014-140732,2014-11-11,Matt Abelman,Home Office,Los Angeles,California,West,Phones,Mophie Juice Pack Helium for iPhone,575.928,9,0.2,57.5928
+CA-2014-153983,2014-11-29,Alan Hwang,Consumer,San Francisco,California,West,Phones,Wilson SignalBoost 841262 DB PRO Amplifier Kit,575.92,2,0.2,71.99
+CA-2015-156566,2015-10-01,Eric Murdock,Consumer,Portland,Oregon,West,Phones,Wilson Electronics DB Pro Signal Booster,572.8,2,0.2,50.12
+CA-2017-120404,2017-11-20,Katharine Harms,Corporate,New York City,New York,East,Phones,Apple iPhone 5S,569.99,1,0.0,170.997
+CA-2016-133613,2016-06-17,Christine Phan,Corporate,Waterbury,Connecticut,East,Phones,Wireless Extenders zBoost YX545 SOHO Signal Booster,566.97,3,0.0,153.0819
+CA-2014-134278,2014-07-06,Emily Phan,Consumer,New York City,New York,East,Copiers,Canon Imageclass D680 Copier / Fax,559.992,1,0.2,174.9975
+CA-2014-163419,2014-11-11,Tracy Zic,Consumer,Louisville,Colorado,West,Phones,Samsung Galaxy S III - 16GB - pebble blue (T-Mobile),559.984,2,0.2,55.9984
+CA-2015-140557,2015-09-07,Tanja Norvell,Home Office,New York City,New York,East,Accessories,Razer Kraken PRO Over Ear PC and Music Headset,559.93,7,0.0,167.979
+US-2016-163881,2016-11-24,Sung Pak,Corporate,Los Angeles,California,West,Accessories,Logitech G500s Laser Gaming Mouse with Adjustable Weight Tuning,559.92,8,0.0,190.3728
+CA-2016-134803,2016-05-28,Clay Ludtke,Consumer,Los Angeles,California,West,Machines,Okidata C331dn Printer,558.4,2,0.2,41.88
+CA-2015-147501,2015-08-02,Corey-Lock,Consumer,Seattle,Washington,West,Machines,Okidata C331dn Printer,558.4,2,0.2,41.88
+CA-2015-157805,2015-08-31,Rick Huthwaite,Home Office,San Diego,California,West,Phones,Toshiba IPT2010-SD IP Telephone,555.96,5,0.2,41.697
+CA-2017-116953,2017-04-24,Susan Vittorini,Consumer,Mesa,Arizona,West,Phones,AT&T 841000 Phone,552.0,10,0.2,34.5
+CA-2015-114811,2015-11-08,Keith Dawkins,Corporate,New York City,New York,East,Phones,Mitel MiVoice 5330e IP Phone,549.98,2,0.0,142.9948
+CA-2017-105333,2017-11-30,Victor Preis,Home Office,New York City,New York,East,Phones,Panasonic Business Telephones KX-T7736,546.06,3,0.0,163.818
+CA-2017-161410,2017-06-26,Chris Cortes,Consumer,Philadelphia,Pennsylvania,East,Phones,Plantronics Voyager Pro HD - Bluetooth Headset,545.916,14,0.4,72.7888
+CA-2017-108791,2017-07-27,Tony Molinari,Consumer,Yonkers,New York,East,Phones,Nortel Networks T7316 E Nt8 B27,543.92,8,0.0,135.98
+CA-2017-115546,2017-05-14,Amy Hunt,Consumer,New York City,New York,East,Phones,Google Nexus 5,539.97,3,0.0,134.9925
+US-2014-144078,2014-11-25,Richard Bierner,Consumer,Los Angeles,California,West,Phones,Logitech Mobile Speakerphone P710e - speaker phone,539.92,5,0.2,47.243
+CA-2015-138485,2015-02-27,Nora Paige,Consumer,Seattle,Washington,West,Accessories,Microsoft Natural Keyboard Elite,538.92,9,0.0,80.838
+US-2017-147886,2017-03-28,Dave Hallsten,Corporate,Fairfield,California,West,Machines,StarTech.com 10/100 VDSL2 Ethernet Extender Kit,532.72,2,0.2,53.272
+US-2017-169551,2017-07-07,Rob Lucas,Consumer,Philadelphia,Pennsylvania,East,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,527.92,2,0.2,85.787
+CA-2015-111206,2015-07-18,Roland Fjeld,Consumer,San Diego,California,West,Accessories,Logitech G35 7.1-Channel Surround Sound Headset,519.96,4,0.0,176.7864
+CA-2017-122364,2017-09-24,Frank Atkinson,Corporate,Los Angeles,California,West,Machines,Socket Bluetooth Cordless Hand Scanner (CHS),506.28,3,0.2,177.198
+CA-2015-113145,2015-11-01,Valerie Dominguez,Consumer,New York City,New York,East,Phones,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,503.96,4,0.0,125.99
+CA-2015-129917,2015-10-02,Henry MacAllister,Consumer,Los Angeles,California,West,Phones,HTC One Mini,503.96,5,0.2,50.396
